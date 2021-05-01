@@ -7,7 +7,7 @@ Welcome to the 2021OSS_Team1 wiki!
 백지장도 맞들면 낫다! WELCOME TO STUDY와 함께 스터디원을 구해보세요!
 
 ## 목차
-1. 서비스(https://github.com/seohyunseo/2021OSS_Team1.wiki.git)
+1. [서비스](https://github.com/seohyunseo/2021OSS_Team1.wiki.git)
  * 서비스 상세
  * 기술 상세
  * 사용 가이드
